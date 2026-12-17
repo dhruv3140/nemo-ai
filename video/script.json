@@ -1,0 +1,96 @@
+{
+ "voice": "en-IN-PrabhatNeural",
+ "rate": "+6%",
+ "sections": [
+  {
+   "id": "open",
+   "caption": "Most people get paid and lose track by the 20th",
+   "say": "Most people get paid, and by the twentieth they cannot say where it went. This is Nemo. One honest picture of your money, and one thing to do next."
+  },
+  {
+   "id": "welcome",
+   "caption": "One tap in. No forms to abandon.",
+   "say": "One tap in. No forms to abandon, no verification email to wait for."
+  },
+  {
+   "id": "onboarding1",
+   "caption": "Five questions, then it is done",
+   "say": "Setup is five questions. Your name and your currency."
+  },
+  {
+   "id": "onboarding2",
+   "caption": "What lands in your account each month",
+   "say": "What lands in your account each month. Everything else is measured against this number, so it is the one that matters."
+  },
+  {
+   "id": "voice",
+   "caption": "Same questions by voice",
+   "say": "The same questions work by voice, because typing on a phone is where onboarding dies. The mic shows its real state, and if it cannot hear you it hands the field back to typing instead of blocking you. Both modes feed the same parser."
+  },
+  {
+   "id": "onboarding3",
+   "caption": "Fixed first, then the ones that move",
+   "say": "Then what goes out. Rent and bills are fixed. Food, transport and shopping move around, so they get their own line."
+  },
+  {
+   "id": "onboarding4",
+   "caption": "One goal, kept in view",
+   "say": "And one goal, with a target and a date. That is the whole setup."
+  },
+  {
+   "id": "review",
+   "caption": "The whole picture before you commit",
+   "say": "Nemo shows the picture before it saves anything. What comes in, what goes out, what is left."
+  },
+  {
+   "id": "dashboard",
+   "caption": "Every number comes from the backend",
+   "say": "Every number on this screen comes from the backend. Safe to spend is what is left after rent, bills and the money already set aside for savings."
+  },
+  {
+   "id": "donut",
+   "caption": "Where it actually went",
+   "say": "The ring is where the money actually went, biggest first. Food leads, transport is already over its plan, and the character gives you one nudge instead of ten."
+  },
+  {
+   "id": "chat1",
+   "caption": "Ask in plain language",
+   "say": "You can just ask. Where did my money go? The answer is built from the same numbers you just saw."
+  },
+  {
+   "id": "chat2",
+   "caption": "The chat writes to the same database",
+   "say": "Set my savings goal to one lakh. The tool runs, the chip confirms it, and the ring on the home screen moves, because the chat writes to the same database the dashboard reads."
+  },
+  {
+   "id": "chat3",
+   "caption": "Can I afford this? With the number behind it",
+   "say": "And before you buy something, ask. It fits, barely, and it tells you what is left afterwards. No number is invented. If the model has nothing to stand on, the reply does not ship."
+  },
+  {
+   "id": "budget",
+   "caption": "Move one plan, watch the number change",
+   "say": "In the budget tab, moving one plan recomputes safe to spend on the server, so the two screens can never disagree."
+  },
+  {
+   "id": "goal",
+   "caption": "A goal you can actually see",
+   "say": "The goal keeps its own ring and timeline. A top-up counts as saved, not spent."
+  },
+  {
+   "id": "statement",
+   "caption": "A CSV statement, parsed for real",
+   "say": "A bank statement can come in as a CSV. Nemo reads the rows, guesses a category for each one, and asks before it adds anything. A PDF is accepted and read on the next sync, which is honest instead of pretending to do OCR."
+  },
+  {
+   "id": "tech",
+   "caption": "Expo, Node, SQLite, one tool contract",
+   "say": "Underneath, it is React Native with Expo on the phone, a Node API in front of SQLite, and one tool contract shared by the chat. With an API key the model picks the tool. Without one, an intent router does, so the demo never depends on a key."
+  },
+  {
+   "id": "close",
+   "caption": "Nemo",
+   "say": "If I had another week, I would add the weekly letter the character writes, and a what-if simulator. The order stays the same though. Set the picture, then explain it, then act on it. That is Nemo."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "nemo-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nemo API: owns every number the app shows.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  }
+}
