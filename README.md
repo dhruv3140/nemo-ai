@@ -3,8 +3,10 @@
 An AI personal-finance companion for the Humanity Founders hackathon assignment
 (AI Full Stack Mobile Engineer). React Native + Expo app, Node API, SQLite.
 
-The demo video is in `video/` and the release APK link is in the submission
-message; this repo is the source.
+Demo video: `video/nemo-demo.mp4` (3:35, voiceover and captions).
+Android APK (70 MB): https://expo.dev/artifacts/eas/e-QHAt9AwCVHDVbEKJaSS8gHuW_rdfuqJJEWkfXaFPg.apk
+
+This repo is the source.
 
 ## What it does
 
