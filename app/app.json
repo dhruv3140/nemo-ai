@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Nemo",
+    "slug": "nemo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "nemo",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#080B10",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#080B10"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nemo.finance",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Nemo uses the mic so you can answer onboarding questions by voice.",
+        "NSSpeechRecognitionUsageDescription": "Nemo turns your spoken answers into numbers."
+      }
+    },
+    "android": {
+      "package": "com.nemo.finance",
+      "adaptiveIcon": {
+        "backgroundColor": "#080B10",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "RECORD_AUDIO",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Nemo uses the mic so you can answer onboarding questions by voice.",
+          "speechRecognitionPermission": "Nemo turns your spoken answers into numbers.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "",
+      "eas": {
+        "projectId": "58319dce-b71a-4613-ad65-acc0a539d1ba"
+      }
+    },
+    "owner": "dhruv3140"
+  }
+}
